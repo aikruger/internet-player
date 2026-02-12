@@ -1,7 +1,7 @@
 {
-	"name": "obsidian-sample-plugin",
+	"name": "obsidian-radio-player",
 	"version": "1.0.0",
-	"description": "This is a sample plugin for Obsidian (https://obsidian.md)",
+	"description": "Online radio player for Obsidian with streaming URL support",
 	"main": "main.js",
 	"type": "module",
 	"scripts": {
@@ -10,8 +10,8 @@
 		"version": "node version-bump.mjs && git add manifest.json versions.json",
 		"lint": "eslint ."
 	},
-	"keywords": [],
-	"license": "0-BSD",
+	"keywords": ["obsidian", "plugin", "radio", "streaming", "audio"],
+	"license": "MIT",
 	"devDependencies": {
 		"@types/node": "^16.11.6",
 		"esbuild": "0.25.5",
@@ -21,9 +21,11 @@
 		"typescript": "^5.8.3",
 		"typescript-eslint": "8.35.1",
 		"@eslint/js": "9.30.1",
-		"jiti": "2.6.1"
+		"jiti": "2.6.1",
+        "@types/uuid": "^9.0.0"
 	},
 	"dependencies": {
-		"obsidian": "latest"
+		"obsidian": "latest",
+        "uuid": "^9.0.0"
 	}
 }

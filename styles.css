@@ -1,8 +1,86 @@
-/*
+/* Status bar container */
+.radio-player-statusbar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 8px;
+}
 
-This CSS file will be included with your plugin, and
-available in the app when your plugin is enabled.
+/* Buttons */
+.radio-player-button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    transition: color 0.2s;
+}
 
-If your plugin does not need CSS, delete this file.
+.radio-player-button:hover {
+    color: var(--text-normal);
+}
 
-*/
+.radio-player-button svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* Station selector */
+.radio-player-station-selector {
+    position: relative;
+}
+
+.radio-player-station-selector select {
+    background: var(--background-secondary);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-size: 12px;
+    color: var(--text-normal);
+    cursor: pointer;
+    max-width: 150px;
+}
+
+.radio-player-station-selector select:hover {
+    background: var(--background-secondary-alt);
+}
+
+/* Now playing text */
+.radio-player-nowplaying {
+    font-size: 12px;
+    color: var(--text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 200px;
+}
+
+/* Volume controls */
+.radio-player-volume-icon {
+    display: flex;
+    align-items: center;
+    color: var(--text-muted);
+}
+
+.radio-player-volume-icon svg {
+    width: 16px;
+    height: 16px;
+}
+
+.radio-player-volume-slider {
+    width: 80px;
+    cursor: pointer;
+}
+
+/* Loading animation */
+.radio-player-loading {
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
